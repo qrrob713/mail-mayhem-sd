@@ -1,1 +1,3 @@
 # mail-mayhem-sd
+
+# This was a game about a mailman who had the capabilities of delivering packages, collecting mail, and at the end of each section gave a boss made of garbage capable of preventing the mailman from progressing to the next looped neighborhood. Within the journey of the mailman, he underwent obstacles that forced him to jump over such as dogs, pile of garbage, and trashcans. The dogs that were implemented into the code were made to chase the mailman to an extent. With the mailman collecting envelopes, the envelopes were used to buy upgrades to help the mailman in his journey of delivering packages. 
